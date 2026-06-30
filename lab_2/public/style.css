@@ -1,0 +1,154 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #1a1a2e;
+  color: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.chat-container {
+  width: 450px;
+  height: 600px;
+  background: #16213e;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.chat-header {
+  background: #0f3460;
+  padding: 16px 20px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  color: #e94560;
+}
+
+.status {
+  font-size: 12px;
+  color: #53d769;
+  margin-top: 4px;
+}
+
+.status.disconnected { color: #e94560; }
+
+.chat-messages {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.message {
+  max-width: 80%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+.message.other {
+  background: #0f3460;
+  align-self: flex-start;
+  border-bottom-left-radius: 4px;
+}
+
+.message .username {
+  font-size: 11px;
+  font-weight: bold;
+  color: #e94560;
+  margin-bottom: 4px;
+}
+
+.message.me {
+  background: #e94560;
+  align-self: flex-end;
+  border-bottom-right-radius: 4px;
+}
+
+.message.system {
+  background: none;
+  align-self: center;
+  color: #888;
+  font-size: 12px;
+  font-style: italic;
+}
+
+.chat-input {
+  display: flex;
+  padding: 12px;
+  background: #0f3460;
+  gap: 8px;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #1a1a2e;
+  color: #eee;
+  font-size: 14px;
+  outline: none;
+}
+
+.chat-input button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #e94560;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.chat-input button:hover { background: #c73550; }
+
+/* Username prompt */
+.username-prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: 12px;
+  padding: 20px;
+}
+
+.username-prompt label {
+  font-size: 16px;
+  color: #ccc;
+}
+
+.username-prompt input {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #1a1a2e;
+  color: #eee;
+  font-size: 14px;
+  outline: none;
+  width: 200px;
+  text-align: center;
+}
+
+.username-prompt button {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 8px;
+  background: #e94560;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: bold;
+}

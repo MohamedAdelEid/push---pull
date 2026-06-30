@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebSocket Chat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="chat-container">
+    <div class="chat-header">
+      💬 WebSocket Chat
+      <div class="status" id="status">Connected</div>
+    </div>
+
+    <!-- Username screen -->
+    <div class="username-prompt" id="usernameScreen">
+      <label>Enter your name to join</label>
+      <input type="text" id="usernameInput" placeholder="Your name..." />
+      <button id="joinBtn">Join Chat</button>
+    </div>
+
+    <!-- Chat screen (hidden initially) -->
+    <div id="chatScreen" style="display: none; flex: 1; flex-direction: column;">
+      <div class="chat-messages" id="messages"></div>
+      <div class="chat-input">
+        <input type="text" id="messageInput" placeholder="Type a message..." />
+        <button id="sendBtn">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
